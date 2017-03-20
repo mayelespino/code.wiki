@@ -23,11 +23,11 @@
 - [Salt Stack](https://github.com/mayelespino/code/tree/master/saltStack)
 
 ## Vagrant 
-Here are some of the Vagranfiles I use: [Vagrant]()
+Here are some of the Vagranfiles I use: [Vagrant](https://github.com/mayelespino/code/tree/master/vagrantFiles)
 
 ## Databases
 
 ## Raspberry pi
+- [Raspberry pi repo](https://github.com/mayelespino/raspberry-pi)
 
 ## Other
-
