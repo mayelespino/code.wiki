@@ -5,18 +5,22 @@
 - [c](https://github.com/mayelespino/code/tree/master/c)
 - [c++](https://github.com/mayelespino/code/tree/master/cpp)
 - [Python](https://github.com/mayelespino/code/tree/master/python)
+- [bash scripting and related](https://github.com/mayelespino/code/tree/master/bash)
 ### Languages I have some experience on but still learning
 - [perl](https://github.com/mayelespino/code/tree/master/perl)
 - [java](https://github.com/mayelespino/code/tree/master/go-lang)
 - [PHP](https://github.com/mayelespino/code/tree/master/php)
+
 ### Languages I started learning
 - [go a.k.a. golang](https://github.com/mayelespino/code/tree/master/go-lang)
 - [lua](https://github.com/mayelespino/code/tree/master/lua)
-- [objective-c](https://github.com/mayelespino/code/tree/master/objective-c)
 - [Dlang](https://github.com/mayelespino/code/tree/master/dlang)
 - [Ruby](https://github.com/mayelespino/code/tree/master/ruby)
 - [Scala](https://github.com/mayelespino/code/tree/master/scala)
+
+- [objective-c](https://github.com/mayelespino/code/tree/master/objective-c)
 - [Swift](https://github.com/mayelespino/code/tree/master/swift)
+- [Coccoa](https://github.com/mayelespino/code/tree/master/LearningCocoa/CurrencyConverter)
 
 ## Configuration management
 - [Ansible](https://github.com/mayelespino/code/tree/master/ansible)
@@ -31,3 +35,4 @@ Here are some of the Vagranfiles I use: [Vagrant](https://github.com/mayelespino
 - [Raspberry pi repo](https://github.com/mayelespino/raspberry-pi)
 
 ## Other
+- [Automator](https://github.com/mayelespino/code/tree/master/Automator)
