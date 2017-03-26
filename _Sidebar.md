@@ -1,2 +1,4 @@
-[Mayel Espino's Home Page](http://mayelespino.com)
-[Languages page](https://github.com/mayelespino/code/wiki/Languages)
+- [Mayel Espino's Home Page](http://mayelespino.com)
+- [Languages Page](https://github.com/mayelespino/code/wiki/Languages)
+- [Configuration management](https://github.com/mayelespino/code/wiki/Configuration-management)
+- [Vagran Page] ()
