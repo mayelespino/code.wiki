@@ -36,3 +36,7 @@ Here are some of the Vagranfiles I use: [Vagrant](https://github.com/mayelespino
 
 ## Other
 - [Automator](https://github.com/mayelespino/code/tree/master/Automator)
+
+# Code practice & tutorials
+- [tree house](https://teamtreehouse.com/subscribe/plans?trial=yes)
+- [codebyte](]https://coderbyte.com/member/?promo=octpromo5578)
