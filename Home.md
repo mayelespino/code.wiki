@@ -39,4 +39,4 @@ Here are some of the Vagranfiles I use: [Vagrant](https://github.com/mayelespino
 
 # Code practice & tutorials
 - [tree house](https://teamtreehouse.com/subscribe/plans?trial=yes)
-- [codebyte](]https://coderbyte.com/member/?promo=octpromo5578)
+- [codebyte](https://coderbyte.com/member/?promo=octpromo5578)
