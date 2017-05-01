@@ -4,7 +4,7 @@
 ### Languages I have used for a long time
 - [c](https://github.com/mayelespino/code/tree/master/c)
 - [c++](https://github.com/mayelespino/code/tree/master/cpp)
-- [Python](https://github.com/mayelespino/code/tree/master/python)
+- [python examples](https://github.com/mayelespino/code/tree/master/python) | [python notes](https://github.com/mayelespino/code/blob/master/python/flask/notes.md)
 - [bash scripting and related](https://github.com/mayelespino/code/tree/master/bash)
 ### Languages I have some experience on but still learning
 - [perl](https://github.com/mayelespino/code/tree/master/perl)
