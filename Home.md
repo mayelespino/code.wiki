@@ -37,5 +37,8 @@ Here are some of the Vagranfiles I use: [Vagrant](https://github.com/mayelespino
 ## Other
 - [Automator](https://github.com/mayelespino/code/tree/master/Automator)
 
-# Code practice & tutorials
-[Tree house](https://teamtreehouse.com/subscribe/plans?trial=yes), [codebyte](https://coderbyte.com/member/?promo=octpromo5578) , [Educative](https://www.educative.io) , [Codewars](https://www.codewars.com) ,[TopCoder](https://www.topcoder.com) , [HackerRank](https://www.hackerrank.com/dashboard) , [Pramp](https://www.pramp.com) , [Gainlo](http://www.gainlo.co/#!/) , [Project Euler](https://projecteuler.net)
+# Code practice 
+[codebyte](https://coderbyte.com/member/?promo=octpromo5578) , [Educative](https://www.educative.io) , [Codewars](https://www.codewars.com) ,[TopCoder](https://www.topcoder.com) , [HackerRank](https://www.hackerrank.com/dashboard) , [Pramp](https://www.pramp.com) , [Gainlo](http://www.gainlo.co/#!/) , [Project Euler](https://projecteuler.net)
+
+# Tutorials and training classes
+[Tree house](https://teamtreehouse.com/subscribe/plans?trial=yes), [Cursera](https://www.coursera.org), [lyda](https://www.lynda.com)
