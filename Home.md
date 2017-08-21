@@ -38,7 +38,7 @@ Here are some of the Vagranfiles I use: [Vagrant](https://github.com/mayelespino
 - [Automator](https://github.com/mayelespino/code/tree/master/Automator)
 
 # Code practice 
-[codebyte](https://coderbyte.com/member/?promo=octpromo5578) , [Educative](https://www.educative.io) , [Codewars](https://www.codewars.com) ,[TopCoder](https://www.topcoder.com) , [HackerRank](https://www.hackerrank.com/dashboard) , [Pramp](https://www.pramp.com) , [Gainlo](http://www.gainlo.co/#!/) , [Project Euler](https://projecteuler.net),[codekata](http://codekata.com/kata/codekata-intro/),[crack the interview code](https://github.com/gaylemcd/ctci),[CareerCup](http://www.careercup.com/page)
+[codebyte](https://coderbyte.com/member/?promo=octpromo5578) , [Educative](https://www.educative.io) , [Codewars](https://www.codewars.com) ,[TopCoder](https://www.topcoder.com) , [HackerRank](https://www.hackerrank.com/dashboard) , [Pramp](https://www.pramp.com) , [Gainlo](http://www.gainlo.co/#!/) , [Project Euler](https://projecteuler.net),[codekata](http://codekata.com/kata/codekata-intro/),[crack the interview code](https://github.com/gaylemcd/ctci),[CareerCup](http://www.careercup.com/page),[LeetCode]( https://leetcode.com/problemset/algorithms/)
 
 # Tutorials and training classes
 [Tree house](https://teamtreehouse.com/subscribe/plans?trial=yes), [Cursera](https://www.coursera.org), [lyda](https://www.lynda.com),[skillshare](https://www.skillshare.com)
