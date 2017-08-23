@@ -42,3 +42,6 @@ Here are some of the Vagranfiles I use: [Vagrant](https://github.com/mayelespino
 
 # Tutorials and training classes
 [Tree house](https://teamtreehouse.com/subscribe/plans?trial=yes), [Cursera](https://www.coursera.org), [lyda](https://www.lynda.com),[skillshare](https://www.skillshare.com)
+
+# Notebook
+[General](https://github.com/mayelespino/code/tree/master/general/index.md)
