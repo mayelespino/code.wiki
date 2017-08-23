@@ -44,4 +44,5 @@ Here are some of the Vagranfiles I use: [Vagrant](https://github.com/mayelespino
 [Tree house](https://teamtreehouse.com/subscribe/plans?trial=yes), [Cursera](https://www.coursera.org), [lyda](https://www.lynda.com),[skillshare](https://www.skillshare.com)
 
 # Notebook
-[General](https://github.com/mayelespino/code/tree/master/general/index.md)
+Here I keep my notes in general CS topics.
+[Index](https://github.com/mayelespino/code/tree/master/general/index.md)
