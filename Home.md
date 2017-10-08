@@ -52,7 +52,7 @@ Here are some of the Vagranfiles I use: [Vagrant](https://github.com/mayelespino
 - [LeetCode]( https://leetcode.com/problemset/algorithms/)
 - [Code Chef](https://www.codechef.com)
 - [TripleByte](https://triplebyte.com)
-- [Ideone is an online compiler and debugging tool which allows youto compile source code and execute it online in more than 60 programming languages](https://ideone.com)
+- [Ideone](https://ideone.com) is an online compiler and debugging tool which allows youto compile source code and execute it online in more than 60 programming languages
 
 # Tutorials and training classes
 - [Tree house](https://teamtreehouse.com/subscribe/plans?trial=yes)
