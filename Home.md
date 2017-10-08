@@ -12,7 +12,7 @@
 - [PHP](https://github.com/mayelespino/code/tree/master/php)
 
 ### Languages I started learning
-- [go a.k.a. golang](https://github.com/mayelespino/code/tree/master/go-lang)
+- [go](https://github.com/mayelespino/code/tree/master/go) a.k.a. golang
 - [lua](https://github.com/mayelespino/code/tree/master/lua)
 - [Dlang](https://github.com/mayelespino/code/tree/master/dlang)
 - [Ruby](https://github.com/mayelespino/code/tree/master/ruby)
