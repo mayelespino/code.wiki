@@ -16,7 +16,7 @@
 - [Code Chef](https://www.codechef.com)
 - [TripleByte](https://triplebyte.com)
 - [Ideone](https://ideone.com) is an online compiler and debugging tool which allows youto compile source code and execute it online in more than 60 programming languages
-
+- [exercism](https://github.com/exercism)
 # Tutorials and training classes
 - [Tree house](https://teamtreehouse.com/subscribe/plans?trial=yes)
 - [Cursera](https://www.coursera.org)
@@ -29,8 +29,3 @@ Here I keep my notes in general CS topics.
 
 # Preparing for interviews
 - [videos stanford](http://theory.stanford.edu/~tim/videos.html)
-- [topcoder](topcoder.com)
-- [hackerrank](https://www.hackerrank.com/dashboard)
-- [careercup](https://www.careercup.com)
-- [leetcode](https://leetcode.com/accounts/login/)
-
