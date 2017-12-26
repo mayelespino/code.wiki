@@ -17,6 +17,8 @@
 - [TripleByte](https://triplebyte.com)
 - [Ideone](https://ideone.com) is an online compiler and debugging tool which allows youto compile source code and execute it online in more than 60 programming languages
 - [exercism](https://github.com/exercism)
+- [codefights](https://codefights.com/)
+
 # Tutorials and training classes
 - [Tree house](https://teamtreehouse.com/subscribe/plans?trial=yes)
 - [Cursera](https://www.coursera.org)
