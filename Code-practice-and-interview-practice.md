@@ -19,3 +19,12 @@
 - [Interview Cake](https://www.interviewcake.com)
 - [codementor](https://www.codementor.io)
 - [geeks for geeks](https://www.geeksforgeeks.org)
+
+## Interview practice
+- [Interviewing](https://interviewing.io)
+
+# Preparing for interviews and mock interviews
+- [videos stanford](http://theory.stanford.edu/~tim/videos.html)
+- [codementor](https://www.codementor.io)
+- [gainlo](http://www.gainlo.co/#!/)
+- [interviewing.io](https://interviewing.io)
