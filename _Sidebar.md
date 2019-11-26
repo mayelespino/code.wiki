@@ -1,1 +1,1 @@
-[Wiki](https://github.com/mayelespino/code/wiki)
+[Wiki Home](https://github.com/mayelespino/code/wiki)
