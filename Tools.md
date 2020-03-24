@@ -1,4 +1,5 @@
 # Tools
+- [Pastebin](https://pastebin.com)
 - [Ideone](https://ideone.com) is an online compiler and debugging tool which allows youto compile source code and execute it online in more than 60 programming languages
 - [Collabedit](http://collabedit.com)
 - [PiazaCloud](https://paiza.cloud/en/)
