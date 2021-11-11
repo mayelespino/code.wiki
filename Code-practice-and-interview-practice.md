@@ -21,6 +21,8 @@
 - [geeks for geeks](https://www.geeksforgeeks.org)
 - [reddit](https://www.reddit.com/r/cscareerquestions/comments/1jov24/heres_how_to_prepare_for_tech_interviews/)
 - [Back To Back SWE](https://backtobackswe.com/)
+- [Daily Coding Problem](https://www.dailycodingproblem.com/?ref=csdojo)
+- [csdojo](https://www.csdojo.io)
 
 ## Interview practice
 - [Interviewing](https://interviewing.io)
