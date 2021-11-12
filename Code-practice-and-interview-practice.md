@@ -23,6 +23,7 @@
 - [Back To Back SWE](https://backtobackswe.com/)
 - [Daily Coding Problem](https://www.dailycodingproblem.com/?ref=csdojo)
 - [csdojo](https://www.csdojo.io)
+- [Grokking the System design interview](https://www.educative.io/courses/grokking-the-system-design-interview)
 
 ## Interview practice
 - [Interviewing](https://interviewing.io)
