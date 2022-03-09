@@ -27,6 +27,7 @@
 - [csdojo](https://www.csdojo.io)
 - [Grokking the System design interview](https://www.educative.io/courses/grokking-the-system-design-interview)
 - [interviewready.io](https://get.interviewready.io)
+- [jovian.ai](https://jovian.ai/learn/data-structures-and-algorithms-in-python)
 
 # Preparing for interviews and mock interviews
 - [videos stanford](http://theory.stanford.edu/~tim/videos.html)
