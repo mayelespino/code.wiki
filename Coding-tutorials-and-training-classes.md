@@ -13,6 +13,7 @@
 - [tuts+](https://tutsplus.com)
 - [Kahn Academy](https://www.khanacademy.org)
 - [codementor](https://www.codementor.io)
+- [/csharp-video-tutorials](https://csharp-video-tutorials.blogspot.com/p/free-c-video-tutorial-for-beginners.html)
 
 # For pay
 
