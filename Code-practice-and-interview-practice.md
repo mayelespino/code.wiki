@@ -29,8 +29,11 @@
 - [interviewready.io](https://get.interviewready.io)
 - [jovian.ai](https://jovian.ai/learn/data-structures-and-algorithms-in-python)
 - [NeetCode](https://neetcode.io)
+- [AlgoMonster](https://algo.monster/)
+
 
 # Preparing for interviews and mock interviews
+- [byte-by-byte](https://join.byte-by-byte.com/)
 - [videos stanford](http://theory.stanford.edu/~tim/videos.html)
 - [codementor](https://www.codementor.io)
 - [gainlo](http://www.gainlo.co/#!/)
