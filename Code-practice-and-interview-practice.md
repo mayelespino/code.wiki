@@ -33,7 +33,7 @@
 
 
 # Preparing for interviews and mock interviews
-- [byte-by-byte](https://join.byte-by-byte.com/)
+- [byte-by-byte](https://www.byte-by-byte.com)
 - [videos stanford](http://theory.stanford.edu/~tim/videos.html)
 - [codementor](https://www.codementor.io)
 - [gainlo](http://www.gainlo.co/#!/)
