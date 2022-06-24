@@ -18,6 +18,7 @@
 # For pay
 
 - [Udacity](https://www.udacity.com)
+- [Educative](https://www.educative.io)
 
 # Other educational sites
 
