@@ -30,6 +30,7 @@
 - [jovian.ai](https://jovian.ai/learn/data-structures-and-algorithms-in-python)
 - [NeetCode](https://neetcode.io)
 - [AlgoMonster](https://algo.monster/)
+- [log2base2.com](https://log2base2.com/pricing)
 
 
 # Preparing for interviews and mock interviews
