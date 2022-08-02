@@ -34,6 +34,7 @@
 
 
 # Preparing for interviews and mock interviews
+
 - [byte-by-byte](https://www.byte-by-byte.com)
 - [videos stanford](http://theory.stanford.edu/~tim/videos.html)
 - [codementor](https://www.codementor.io)
@@ -42,3 +43,4 @@
 - [formation.dev](https://formation.dev)
 - [byte-by-byte](https://join.byte-by-byte.com/evergreen-optin)
 - [tryexponent.com](https://www.tryexponent.com/?src=nav)
+- [preply.com](Design Interview )
