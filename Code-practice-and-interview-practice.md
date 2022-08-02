@@ -43,4 +43,4 @@
 - [formation.dev](https://formation.dev)
 - [byte-by-byte](https://join.byte-by-byte.com/evergreen-optin)
 - [tryexponent.com](https://www.tryexponent.com/?src=nav)
-- [preply.com](https://youtu.be/aNb95M8Qt5o)
+- [preply.com](https://prepfully.com/practice-interviews)
