@@ -15,6 +15,7 @@
 - [codementor](https://www.codementor.io)
 - [csharp-video-tutorials](https://csharp-video-tutorials.blogspot.com/p/free-c-video-tutorial-for-beginners.html)
 - [system-design-primer](https://github.com/donnemartin/system-design-primer)
+- [Automation Step by Step](https://automationstepbystep.com/)
 
 # For pay
 
