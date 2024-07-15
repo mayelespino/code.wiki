@@ -5,3 +5,4 @@
 
 # YouTube channels
 - [Continuous Delivery](https://www.youtube.com/@ContinuousDelivery)
+- [ByteByteGo](https://www.youtube.com/@ByteByteGo)
